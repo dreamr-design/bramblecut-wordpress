@@ -154,6 +154,10 @@
       <wp:meta_key><![CDATA[theme_cover]]></wp:meta_key>
       <wp:meta_value><![CDATA[img/veg/garlic.svg]]></wp:meta_value>
     </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover_alt]]></wp:meta_key>
+      <wp:meta_value><![CDATA[A head of garlic with red-streaked cloves, a cut green stem and short roots]]></wp:meta_value>
+    </wp:postmeta>
   </item>
   <item>
     <title><![CDATA[Six squash, six ways: a cook's guide to the October crate]]></title>
@@ -192,6 +196,10 @@
     <wp:postmeta>
       <wp:meta_key><![CDATA[theme_cover]]></wp:meta_key>
       <wp:meta_value><![CDATA[img/veg/squash.svg]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover_alt]]></wp:meta_key>
+      <wp:meta_value><![CDATA[A delicata squash lying on its side, cream with bold green stripes]]></wp:meta_value>
     </wp:postmeta>
   </item>
   <item>
@@ -235,6 +243,10 @@
     <wp:postmeta>
       <wp:meta_key><![CDATA[theme_cover]]></wp:meta_key>
       <wp:meta_value><![CDATA[img/veg/pepper.svg]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover_alt]]></wp:meta_key>
+      <wp:meta_value><![CDATA[A whole red sweet pepper with a curved green stem]]></wp:meta_value>
     </wp:postmeta>
   </item>
   <item>
@@ -281,6 +293,10 @@
       <wp:meta_key><![CDATA[theme_cover]]></wp:meta_key>
       <wp:meta_value><![CDATA[img/veg/tomato.svg]]></wp:meta_value>
     </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover_alt]]></wp:meta_key>
+      <wp:meta_value><![CDATA[A wide, ribbed heirloom tomato, ripe red with its green stem on]]></wp:meta_value>
+    </wp:postmeta>
   </item>
   <item>
     <title><![CDATA[Keep the crate crisp: storing roots and greens]]></title>
@@ -325,6 +341,10 @@
       <wp:meta_key><![CDATA[theme_cover]]></wp:meta_key>
       <wp:meta_value><![CDATA[img/veg/beet.svg]]></wp:meta_value>
     </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover_alt]]></wp:meta_key>
+      <wp:meta_value><![CDATA[A red beet with its two leafy tops still attached and a short taproot]]></wp:meta_value>
+    </wp:postmeta>
   </item>
   <item>
     <title><![CDATA[The first crates are radishes. Here is what to do with twenty of them.]]></title>
@@ -368,6 +388,10 @@
       <wp:meta_key><![CDATA[theme_cover]]></wp:meta_key>
       <wp:meta_value><![CDATA[img/veg/radish.svg]]></wp:meta_value>
     </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover_alt]]></wp:meta_key>
+      <wp:meta_value><![CDATA[A round red radish with a white tip and three green leaves]]></wp:meta_value>
+    </wp:postmeta>
   </item>
   <item>
     <title><![CDATA[Forty rows of seed potatoes, and why we wait for the oaks]]></title>
@@ -409,6 +433,10 @@
     <wp:postmeta>
       <wp:meta_key><![CDATA[theme_cover]]></wp:meta_key>
       <wp:meta_value><![CDATA[img/veg/potato.svg]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover_alt]]></wp:meta_key>
+      <wp:meta_value><![CDATA[A plump red potato with dark eyes, printed in red and green ink]]></wp:meta_value>
     </wp:postmeta>
   </item>
 </channel>

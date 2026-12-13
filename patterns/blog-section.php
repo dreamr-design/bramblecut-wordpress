@@ -12,7 +12,7 @@
 <article class="post-card">
               <div class="packet">
                 <div class="packet__top"><span>Farm note</span><span class="reg" aria-hidden="true"></span></div>
-                <div class="packet__art"><img src="{theme:post:cover}" alt="" width="200" height="200" loading="lazy"></div>
+                <div class="packet__art"><img src="{theme:post:cover}" alt="{theme:post:alt}" width="200" height="200" loading="lazy"></div>
                 <h2 class="packet__name"><a href="{theme:post:url}">{theme:post:title}</a></h2>
                 <p class="post-card__excerpt">{theme:post:description}</p>
                 <p class="post-card__by"><span>Bramblecut Farm</span><span class="post-date">{theme:post:date}</span></p>

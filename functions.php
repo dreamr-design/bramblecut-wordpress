@@ -192,7 +192,7 @@ function farm_csa_fill_token( $match ) {
 }
 
 /**
- * The aria-current mark for the nav link of the page being shown
+ * The aria-current mark for the nav link of the page being shown, the blog's on its later pages too
  *
  * @param string $path The link's site path.
  * @return string
@@ -201,13 +201,14 @@ function farm_csa_current( $path ) {
 	$request = isset( $_SERVER['REQUEST_URI'] ) ? wp_unslash( $_SERVER['REQUEST_URI'] ) : '/';
 	$here    = untrailingslashit( (string) wp_parse_url( $request, PHP_URL_PATH ) );
 	$there   = untrailingslashit( (string) wp_parse_url( home_url( $path ), PHP_URL_PATH ) );
-	return $here === $there ? ' aria-current="page"' : '';
+	$later   = '/blog/' === $path && preg_match( '#^' . preg_quote( $there, '#' ) . '/page/\d+$#', $here );
+	return $here === $there || $later ? ' aria-current="page"' : '';
 }
 
 /**
  * One field of the post being shown, in the blog loop or on the article page
  *
- * @param string $field title, url, date, description or cover.
+ * @param string $field title, url, date, description, cover or alt.
  * @return string
  */
 function farm_csa_post( $field ) {
@@ -226,6 +227,11 @@ function farm_csa_post( $field ) {
 			}
 			$cover = get_post_meta( get_the_ID(), 'theme_cover', true );
 			return $cover ? esc_url( get_theme_file_uri( 'assets/' . $cover ) ) : '';
+		case 'alt':
+			if ( has_post_thumbnail() ) {
+				return esc_attr( get_post_meta( get_post_thumbnail_id(), '_wp_attachment_image_alt', true ) );
+			}
+			return esc_attr( get_post_meta( get_the_ID(), 'theme_cover_alt', true ) );
 	}
 	return '';
 }

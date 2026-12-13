@@ -48,7 +48,7 @@ wp plugin install wordpress-importer --activate
 wp import demo-content.xml --authors=create
 ```
 
-In Settings, Reading, choose "A static page" and set the homepage to Home and the posts page to Blog.
+In Settings, Reading, choose "A static page" and set the homepage to Home and the posts page to Blog. Write posts as usual, each with a featured image and that image's alt text.
 
 Fill in the services in Appearance, Customize, Services. Every page is a template made of section patterns: edit, move or remove sections in Appearance, Editor, and change the palette and the fonts in its Styles panel.
 
@@ -68,6 +68,8 @@ Fill in the services in Appearance, Customize, Services. Every page is a templat
 - `/about/` About the farm
 - `/contact/` Write to the farm
 - `/blog/` Farm notes
+
+The pages show the email address support@dreamr.design: replace it with your own.
 
 ## Settings
 
