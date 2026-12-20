@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: Shares and pricing: Pick a share size. We plant the rest.
- * Slug: farm-csa/pricing-page
- * Categories: farm-csa
+ * Slug: bramblecut/pricing-page
+ * Categories: bramblecut
  */
 ?>
 <!-- wp:group {"tagName":"section","className":"page-hero","ariaLabel":"Pick a share size. We plant the rest."} -->

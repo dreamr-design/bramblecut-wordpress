@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: Shares and pricing: Shares for 2027
- * Slug: farm-csa/pricing-plans
- * Categories: farm-csa
+ * Slug: bramblecut/pricing-plans
+ * Categories: bramblecut
  */
 ?>
 <!-- wp:html -->

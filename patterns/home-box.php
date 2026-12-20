@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: Home: What's in the crate this week
- * Slug: farm-csa/home-box
- * Categories: farm-csa
+ * Slug: bramblecut/home-box
+ * Categories: bramblecut
  */
 ?>
 <!-- wp:html -->

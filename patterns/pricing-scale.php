@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: Shares and pricing: Pay what fits your kitchen.
- * Slug: farm-csa/pricing-scale
- * Categories: farm-csa
+ * Slug: bramblecut/pricing-scale
+ * Categories: bramblecut
  */
 ?>
 <!-- wp:group {"tagName":"section","className":"section dark","ariaLabel":"Pay what fits your kitchen."} -->

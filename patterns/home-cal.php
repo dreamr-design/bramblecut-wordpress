@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: Home: When each crop comes in
- * Slug: farm-csa/home-cal
- * Categories: farm-csa
+ * Slug: bramblecut/home-cal
+ * Categories: bramblecut
  */
 ?>
 <!-- wp:html -->

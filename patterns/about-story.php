@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: About the farm: From a truck bed to a hollow of our own
- * Slug: farm-csa/about-story
- * Categories: farm-csa
+ * Slug: bramblecut/about-story
+ * Categories: bramblecut
  */
 ?>
 <!-- wp:html -->

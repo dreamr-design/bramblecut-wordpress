@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: Home: Twenty weeks of the farm, packed in a crate.
- * Slug: farm-csa/home-hero
- * Categories: farm-csa
+ * Slug: bramblecut/home-hero
+ * Categories: bramblecut
  */
 ?>
 <!-- wp:html -->

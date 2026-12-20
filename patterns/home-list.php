@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: Home: Get on the list before the seeds go in.
- * Slug: farm-csa/home-list
- * Categories: farm-csa
+ * Slug: bramblecut/home-list
+ * Categories: bramblecut
  */
 ?>
 <!-- wp:html -->

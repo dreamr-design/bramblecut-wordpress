@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: Footer
- * Slug: farm-csa/footer
- * Categories: farm-csa
+ * Slug: bramblecut/footer
+ * Categories: bramblecut
  * Block Types: core/template-part/footer
  * Inserter: no
  */

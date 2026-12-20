@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: Shares and pricing: What comes with each share
- * Slug: farm-csa/pricing-compare
- * Categories: farm-csa
+ * Slug: bramblecut/pricing-compare
+ * Categories: bramblecut
  */
 ?>
 <!-- wp:html -->

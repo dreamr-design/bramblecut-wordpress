@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: Farm notes: blog-section
- * Slug: farm-csa/blog-section
- * Categories: farm-csa
+ * Slug: bramblecut/blog-section
+ * Categories: bramblecut
  */
 ?>
 <!-- wp:group {"tagName":"section","className":"section band","ariaLabel":"Latest farm notes"} -->

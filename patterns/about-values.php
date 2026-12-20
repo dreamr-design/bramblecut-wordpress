@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: About the farm: How we farm, on the back of the packet
- * Slug: farm-csa/about-values
- * Categories: farm-csa
+ * Slug: bramblecut/about-values
+ * Categories: bramblecut
  */
 ?>
 <!-- wp:group {"tagName":"section","className":"section band","ariaLabel":"How we farm, on the back of the packet"} -->

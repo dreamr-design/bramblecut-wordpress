@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: About the farm: The crew in the rows
- * Slug: farm-csa/about-team
- * Categories: farm-csa
+ * Slug: bramblecut/about-team
+ * Categories: bramblecut
  */
 ?>
 <!-- wp:html -->

@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: Header
- * Slug: farm-csa/header
- * Categories: farm-csa
+ * Slug: bramblecut/header
+ * Categories: bramblecut
  * Block Types: core/template-part/header
  * Inserter: no
  */

@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: Home: Eat from the farm your way
- * Slug: farm-csa/home-ways
- * Categories: farm-csa
+ * Slug: bramblecut/home-ways
+ * Categories: bramblecut
  */
 ?>
 <!-- wp:html -->

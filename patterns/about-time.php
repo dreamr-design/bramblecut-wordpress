@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: About the farm: Fifteen seasons, staked out
- * Slug: farm-csa/about-time
- * Categories: farm-csa
+ * Slug: bramblecut/about-time
+ * Categories: bramblecut
  */
 ?>
 <!-- wp:html -->

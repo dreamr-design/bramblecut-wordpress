@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: Write to the farm: Drop us a line. We answer after chores.
- * Slug: farm-csa/contact-page
- * Categories: farm-csa
+ * Slug: bramblecut/contact-page
+ * Categories: bramblecut
  */
 ?>
 <!-- wp:group {"tagName":"section","className":"page-hero","ariaLabel":"Drop us a line. We answer after chores."} -->

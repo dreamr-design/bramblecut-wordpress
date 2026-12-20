@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: About the farm: Two people, one borrowed acre, and a lot of rocks.
- * Slug: farm-csa/about-page
- * Categories: farm-csa
+ * Slug: bramblecut/about-page
+ * Categories: bramblecut
  */
 ?>
 <!-- wp:html -->

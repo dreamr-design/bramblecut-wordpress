@@ -3,7 +3,7 @@
  * Bramblecut: the theme's functions. The templates are block markup; everything that
  * changes per request or per setting is filled here.
  *
- * @package farm-csa
+ * @package bramblecut
  */
 
 /**
@@ -11,7 +11,7 @@
  *
  * @return array
  */
-function farm_csa_settings() {
+function bramblecut_settings() {
 	return array(
 		'chatsy_agent_id' => array(
 			'default' => '',
@@ -30,75 +30,75 @@ function farm_csa_settings() {
  * @param string $key The setting key.
  * @return string
  */
-function farm_csa_setting( $key ) {
-	$settings = farm_csa_settings();
+function bramblecut_setting( $key ) {
+	$settings = bramblecut_settings();
 	return isset( $settings[ $key ] ) ? (string) get_theme_mod( $key, $settings[ $key ]['default'] ) : '';
 }
 
 /**
  * The editor canvas loads the theme's stylesheet and fonts, so it looks like the site
  */
-function farm_csa_setup() {
+function bramblecut_setup() {
 	add_theme_support( 'editor-styles' );
 	add_editor_style( array( 'assets/css/styles.css', 'https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Courier+Prime:wght@400;700&family=Libre+Franklin:wght@400;600;700;800&family=Stardos+Stencil:wght@700&display=swap' ) );
 }
-add_action( 'after_setup_theme', 'farm_csa_setup' );
+add_action( 'after_setup_theme', 'bramblecut_setup' );
 
 /**
  * The pattern category every section pattern of this theme sits in
  */
-function farm_csa_patterns() {
-	register_block_pattern_category( 'farm-csa', array( 'label' => 'Bramblecut' ) );
+function bramblecut_patterns() {
+	register_block_pattern_category( 'bramblecut', array( 'label' => 'Bramblecut' ) );
 }
-add_action( 'init', 'farm_csa_patterns' );
+add_action( 'init', 'bramblecut_patterns' );
 
 /**
  * The stylesheet and main.js on every page
  */
-function farm_csa_assets() {
+function bramblecut_assets() {
 	$version = wp_get_theme()->get( 'Version' );
-	wp_enqueue_style( 'farm-csa', get_theme_file_uri( 'assets/css/styles.css' ), array(), $version );
-	wp_enqueue_script( 'farm-csa', get_theme_file_uri( 'assets/js/main.js' ), array(), $version, array( 'strategy' => 'defer' ) );
+	wp_enqueue_style( 'bramblecut', get_theme_file_uri( 'assets/css/styles.css' ), array(), $version );
+	wp_enqueue_script( 'bramblecut', get_theme_file_uri( 'assets/js/main.js' ), array(), $version, array( 'strategy' => 'defer' ) );
 }
-add_action( 'wp_enqueue_scripts', 'farm_csa_assets' );
+add_action( 'wp_enqueue_scripts', 'bramblecut_assets' );
 // The theme's header carries its own skip link
 remove_action( 'wp_enqueue_scripts', 'wp_enqueue_block_template_skip_link' );
 
 /**
  * The head lines: fonts, icons and any service loader
  */
-function farm_csa_head() {
+function bramblecut_head() {
 	?>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Courier+Prime:wght@400;700&family=Libre+Franklin:wght@400;600;700;800&family=Stardos+Stencil:wght@700&display=swap">
 	<?php
 }
-add_action( 'wp_head', 'farm_csa_head' );
+add_action( 'wp_head', 'bramblecut_head' );
 
 /**
  * The service scripts before </body>
  */
-function farm_csa_footer() {
+function bramblecut_footer() {
 	?>
-<?php if ( farm_csa_setting( 'chatsy_agent_id' ) ) : ?>
-<script src="https://cdn.jsdelivr.net/npm/chatsy@latest/dist/chatsy.min.js" data-agent-id="<?php echo esc_attr( farm_csa_setting( 'chatsy_agent_id' ) ); ?>" data-button-background-color="#862612" data-button-text-color="#FFFFFF"></script>
+<?php if ( bramblecut_setting( 'chatsy_agent_id' ) ) : ?>
+<script src="https://cdn.jsdelivr.net/npm/chatsy@latest/dist/chatsy.min.js" data-agent-id="<?php echo esc_attr( bramblecut_setting( 'chatsy_agent_id' ) ); ?>" data-button-background-color="#862612" data-button-text-color="#FFFFFF"></script>
 <?php endif; ?>
-<?php if ( farm_csa_setting( 'slapform_form_id' ) ) : ?>
+<?php if ( bramblecut_setting( 'slapform_form_id' ) ) : ?>
 <script src="https://cdn.jsdelivr.net/npm/slapform@latest/dist/slapform.min.js" defer></script>
 <?php endif; ?>
 	<?php
 }
-add_action( 'wp_footer', 'farm_csa_footer' );
+add_action( 'wp_footer', 'bramblecut_footer' );
 
 /**
  * The Customizer's Services section: every service setting, under Appearance, Customize
  *
  * @param WP_Customize_Manager $wp_customize The Customizer.
  */
-function farm_csa_customize_register( $wp_customize ) {
+function bramblecut_customize_register( $wp_customize ) {
 	$wp_customize->add_section(
-		'farm_csa_services',
+		'bramblecut_services',
 		array(
 			'title'       => 'Services',
 			'description' => 'The services this theme ships with. Leave a setting empty to turn its service off.',
@@ -116,7 +116,7 @@ function farm_csa_customize_register( $wp_customize ) {
 		array(
 			'label'       => 'Chatsy agent id',
 			'description' => 'Chatsy agent id. Create a free AI chat agent at https://chatsy.ai, paste its id here, and a chat button appears on every page. Leave empty for no chat button.',
-			'section'     => 'farm_csa_services',
+			'section'     => 'bramblecut_services',
 			'type'        => 'text',
 		)
 	);
@@ -132,12 +132,12 @@ function farm_csa_customize_register( $wp_customize ) {
 		array(
 			'label'       => 'Slapform form id',
 			'description' => 'Slapform form id. Create a free form at https://slapform.com and paste its id here; every form on the site then delivers to your inbox with spam protection.',
-			'section'     => 'farm_csa_services',
+			'section'     => 'bramblecut_services',
 			'type'        => 'text',
 		)
 	);
 }
-add_action( 'customize_register', 'farm_csa_customize_register' );
+add_action( 'customize_register', 'bramblecut_customize_register' );
 
 /**
  * Fill the placeholders block markup carries, on every render, so a Customizer change shows at once
@@ -145,14 +145,14 @@ add_action( 'customize_register', 'farm_csa_customize_register' );
  * @param string $content A block's rendered markup.
  * @return string
  */
-function farm_csa_fill( $content ) {
+function bramblecut_fill( $content ) {
 	if ( false === strpos( $content, '{theme:' ) ) {
 		return $content;
 	}
-	$content = preg_replace_callback( '/\{theme:if:([a-z_]+)\}(.*?)\{theme:endif\}/s', 'farm_csa_fill_if', $content );
-	return preg_replace_callback( '/\{theme:([a-z-]+)(?::([^{}]*))?\}/', 'farm_csa_fill_token', $content );
+	$content = preg_replace_callback( '/\{theme:if:([a-z_]+)\}(.*?)\{theme:endif\}/s', 'bramblecut_fill_if', $content );
+	return preg_replace_callback( '/\{theme:([a-z-]+)(?::([^{}]*))?\}/', 'bramblecut_fill_token', $content );
 }
-add_filter( 'render_block', 'farm_csa_fill' );
+add_filter( 'render_block', 'bramblecut_fill' );
 
 /**
  * Keep an if-block's body when its setting is set
@@ -160,8 +160,8 @@ add_filter( 'render_block', 'farm_csa_fill' );
  * @param array $match The setting key and the body.
  * @return string
  */
-function farm_csa_fill_if( $match ) {
-	return farm_csa_setting( $match[1] ) ? $match[2] : '';
+function bramblecut_fill_if( $match ) {
+	return bramblecut_setting( $match[1] ) ? $match[2] : '';
 }
 
 /**
@@ -170,11 +170,11 @@ function farm_csa_fill_if( $match ) {
  * @param array $match The kind and its argument.
  * @return string
  */
-function farm_csa_fill_token( $match ) {
+function bramblecut_fill_token( $match ) {
 	$arg = isset( $match[2] ) ? $match[2] : '';
 	switch ( $match[1] ) {
 		case 'config':
-			return esc_attr( farm_csa_setting( $arg ) );
+			return esc_attr( bramblecut_setting( $arg ) );
 		case 'url':
 			return esc_url( home_url( $arg ) );
 		case 'asset':
@@ -184,9 +184,9 @@ function farm_csa_fill_token( $match ) {
 		case 'site-name':
 			return esc_html( get_bloginfo( 'name' ) );
 		case 'current':
-			return farm_csa_current( $arg );
+			return bramblecut_current( $arg );
 		case 'post':
-			return farm_csa_post( $arg );
+			return bramblecut_post( $arg );
 	}
 	return $match[0];
 }
@@ -197,7 +197,7 @@ function farm_csa_fill_token( $match ) {
  * @param string $path The link's site path.
  * @return string
  */
-function farm_csa_current( $path ) {
+function bramblecut_current( $path ) {
 	$request = isset( $_SERVER['REQUEST_URI'] ) ? wp_unslash( $_SERVER['REQUEST_URI'] ) : '/';
 	$here    = untrailingslashit( (string) wp_parse_url( $request, PHP_URL_PATH ) );
 	$there   = untrailingslashit( (string) wp_parse_url( home_url( $path ), PHP_URL_PATH ) );
@@ -211,7 +211,7 @@ function farm_csa_current( $path ) {
  * @param string $field title, url, date, description, cover or alt.
  * @return string
  */
-function farm_csa_post( $field ) {
+function bramblecut_post( $field ) {
 	switch ( $field ) {
 		case 'title':
 			return esc_html( get_the_title() );
@@ -241,9 +241,9 @@ function farm_csa_post( $field ) {
  *
  * @param WP_Query $query The query about to run.
  */
-function farm_csa_posts_per_page( $query ) {
+function bramblecut_posts_per_page( $query ) {
 	if ( ! is_admin() && $query->is_main_query() && $query->is_home() ) {
 		$query->set( 'posts_per_page', 6 );
 	}
 }
-add_action( 'pre_get_posts', 'farm_csa_posts_per_page' );
+add_action( 'pre_get_posts', 'bramblecut_posts_per_page' );

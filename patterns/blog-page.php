@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: Farm notes: Notes from the rows, written after chores.
- * Slug: farm-csa/blog-page
- * Categories: farm-csa
+ * Slug: bramblecut/blog-page
+ * Categories: bramblecut
  */
 ?>
 <!-- wp:group {"tagName":"section","className":"page-hero","ariaLabel":"Notes from the rows, written after chores."} -->

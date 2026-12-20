@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: A farm note: blog-post-page
- * Slug: farm-csa/blog-post-page
- * Categories: farm-csa
+ * Slug: bramblecut/blog-post-page
+ * Categories: bramblecut
  */
 ?>
 <!-- wp:group {"tagName":"article","className":"post","ariaLabel":"{theme:post:title}"} -->

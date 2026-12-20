@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: Write to the farm: Write, call, or come down the lane
- * Slug: farm-csa/contact-reach
- * Categories: farm-csa
+ * Slug: bramblecut/contact-reach
+ * Categories: bramblecut
  */
 ?>
 <!-- wp:html -->

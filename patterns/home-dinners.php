@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: Home: Dinner is served between the rows.
- * Slug: farm-csa/home-dinners
- * Categories: farm-csa
+ * Slug: bramblecut/home-dinners
+ * Categories: bramblecut
  */
 ?>
 <!-- wp:html -->

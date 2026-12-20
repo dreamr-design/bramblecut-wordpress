@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: About the farm: Come down the lane.
- * Slug: farm-csa/about-visit
- * Categories: farm-csa
+ * Slug: bramblecut/about-visit
+ * Categories: bramblecut
  */
 ?>
 <!-- wp:html -->

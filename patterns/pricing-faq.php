@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: Shares and pricing: Questions, answered
- * Slug: farm-csa/pricing-faq
- * Categories: farm-csa
+ * Slug: bramblecut/pricing-faq
+ * Categories: bramblecut
  */
 ?>
 <!-- wp:html -->

@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: Home: Members, in their own words
- * Slug: farm-csa/home-notes
- * Categories: farm-csa
+ * Slug: bramblecut/home-notes
+ * Categories: bramblecut
  */
 ?>
 <!-- wp:html -->

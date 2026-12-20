@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: About the farm: The farm in numbers
- * Slug: farm-csa/about-num
- * Categories: farm-csa
+ * Slug: bramblecut/about-num
+ * Categories: bramblecut
  */
 ?>
 <!-- wp:group {"tagName":"section","className":"section\u002d\u002dtight dark","ariaLabel":"The farm in numbers"} -->

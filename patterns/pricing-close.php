@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: Shares and pricing: Hold a crate for 2027.
- * Slug: farm-csa/pricing-close
- * Categories: farm-csa
+ * Slug: bramblecut/pricing-close
+ * Categories: bramblecut
  */
 ?>
 <!-- wp:html -->
