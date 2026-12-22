@@ -11,7 +11,7 @@ A small organic farm: CSA farm-share boxes, farm stand, farm dinners
 
 Bramblecut Farm, a fictional five-person certified organic vegetable farm on 22 acres of Driftless hillside near Viroqua, Wisconsin. It sells a twenty-week CSA (the Stand Card, Half, Full and Kitchen shares, with pay-in-4 and sliding-scale options), runs an honor-box farm stand, and hosts four farm dinners a year at one long table in the squash field. The whole site is dressed as seed packets and produce crates, printed in two inks on kraft.
 
-Live demo: https://dreamr-design.github.io/dreamr-web/websites/bramblecut/preview
+Live demo: https://dreamrdesign.com/websites/bramblecut/preview
 
 == Installation ==
 
@@ -23,4 +23,4 @@ Live demo: https://dreamr-design.github.io/dreamr-web/websites/bramblecut/previe
 
 == Copyright ==
 
-Bramblecut WordPress theme, by Dreamr (https://dreamr-design.github.io/dreamr-web). The PHP code is under the license above; the design, stylesheet, scripts, images and copy are under LICENSE.md.
+Bramblecut WordPress theme, by Dreamr (https://dreamrdesign.com). The PHP code is under the license above; the design, stylesheet, scripts, images and copy are under LICENSE.md.
